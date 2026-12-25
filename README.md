@@ -1,6 +1,6 @@
 # rag_sqlite
 
-# SQLite Reddit RAG
+## SQLite Reddit RAG
 
 A local retrieval-augmented generation (RAG) prototype that stores Reddit-style posts in SQLite and answers questions using the stored content.
 
